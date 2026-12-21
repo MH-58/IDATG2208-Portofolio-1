@@ -60,6 +60,7 @@ idatg2208-project
 ├── requirements.txt
 └── README.md
 ```
+Note: The compute log is inaccurate because of redo's, disconnections, and loss/overwritten progress. 
 
 Large files (checkpoints, cached features, downloads) are written to `artifacts/`
 
