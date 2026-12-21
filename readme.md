@@ -32,6 +32,7 @@ idatg2208-project
 │   └── default.yaml        seeds, epochs, paths, settings
 |
 ├── results/                tables, diagrams, compute_log.csv, compute_report.csv
+├── report_figures/         figures merged together
 |
 ├── scripts/
 │   ├── E/                  train ResNet-18, extract features, main evaluation (CIFAR-10)
