@@ -1,0 +1,90 @@
+script,note,gpu,seconds,finished_at
+E/01_train_resnet,cifar10 seed0,Tesla T4,475.8,2026-12-17 14:06:43
+E/02_extract_features,cifar10 resnet18 seed0 sev[5],Tesla T4,111.0,2026-12-17 14:10:12
+E/02_extract_features,cifar10 clip seed0 sev[5],Tesla T4,218.1,2026-12-17 14:14:09
+E/03_evaluate,cifar10 seed0,Tesla T4,111.0,2026-12-17 14:17:02
+E/02_extract_features,cifar10 resnet18 seed0 sev[5],Tesla T4,0.0,2026-12-17 14:17:49
+E/01_train_resnet,cifar10 seed1,Tesla T4,473.3,2026-12-17 14:25:47
+E/02_extract_features,cifar10 resnet18 seed1 sev[5],Tesla T4,113.3,2026-12-17 14:27:47
+E/01_train_resnet,cifar10 seed2,Tesla T4,486.9,2026-12-17 14:35:58
+E/02_extract_features,cifar10 resnet18 seed2 sev[5],Tesla T4,113.2,2026-12-17 14:37:58
+E/01_train_resnet,cifar10 seed3,Tesla T4,478.9,2026-12-17 14:46:02
+E/02_extract_features,cifar10 resnet18 seed3 sev[5],Tesla T4,113.2,2026-12-17 14:48:03
+E/01_train_resnet,cifar10 seed4,Tesla T4,478.6,2026-12-17 14:56:06
+E/02_extract_features,cifar10 resnet18 seed4 sev[5],Tesla T4,113.2,2026-12-17 14:58:07
+E/02_extract_features,cifar10 clip seed0 sev[5],Tesla T4,0.0,2026-12-17 14:58:18
+E/01_train_resnet,cifar100 seed0,Tesla T4,1459.1,2026-12-17 15:22:43
+E/02_extract_features,cifar100 resnet18 seed0 sev[5],Tesla T4,116.2,2026-12-17 15:24:46
+E/01_train_resnet,cifar100 seed1,Tesla T4,480.1,2026-12-17 15:32:50
+E/02_extract_features,cifar100 resnet18 seed1 sev[5],Tesla T4,113.6,2026-12-17 15:34:51
+E/01_train_resnet,cifar100 seed2,Tesla T4,477.9,2026-12-17 15:42:54
+E/02_extract_features,cifar100 resnet18 seed2 sev[5],Tesla T4,113.5,2026-12-17 15:44:54
+E/02_extract_features,cifar10 resnet18 seed0 sev[5],Tesla T4,0.6,2026-12-17 16:10:56
+E/02_extract_features,cifar10 resnet18 seed1 sev[5],Tesla T4,0.0,2026-12-17 16:11:13
+E/02_extract_features,cifar10 resnet18 seed2 sev[5],Tesla T4,0.0,2026-12-17 16:11:29
+E/02_extract_features,cifar10 resnet18 seed3 sev[5],Tesla T4,0.0,2026-12-17 16:11:44
+E/02_extract_features,cifar10 resnet18 seed4 sev[5],Tesla T4,0.0,2026-12-17 16:12:00
+E/02_extract_features,cifar10 clip seed0 sev[5],Tesla T4,0.0,2026-12-17 16:12:20
+E/02_extract_features,cifar100 resnet18 seed0 sev[5],Tesla T4,0.4,2026-12-17 16:23:41
+E/02_extract_features,cifar100 resnet18 seed1 sev[5],Tesla T4,0.0,2026-12-17 16:24:52
+E/02_extract_features,cifar100 resnet18 seed2 sev[5],Tesla T4,0.0,2026-12-17 16:25:12
+E/01_train_resnet,cifar100 seed3,Tesla T4,350.6,2026-12-17 16:31:08
+E/01_train_resnet,cifar100 seed4,Tesla T4,431.3,2026-12-17 16:38:54
+E/02_extract_features,cifar10 resnet18 seed0 sev[5],Tesla T4,0.0,2026-12-17 16:46:32
+E/02_extract_features,cifar10 resnet18 seed1 sev[5],Tesla T4,0.0,2026-12-17 16:46:44
+E/02_extract_features,cifar10 resnet18 seed2 sev[5],Tesla T4,0.0,2026-12-17 16:46:54
+E/02_extract_features,cifar10 resnet18 seed3 sev[5],Tesla T4,0.0,2026-12-17 16:47:06
+E/02_extract_features,cifar10 resnet18 seed4 sev[5],Tesla T4,0.0,2026-12-17 16:47:18
+E/02_extract_features,cifar10 clip seed0 sev[5],Tesla T4,0.0,2026-12-17 16:47:30
+E/02_extract_features,cifar100 resnet18 seed0 sev[5],Tesla T4,0.0,2026-12-17 16:47:43
+E/02_extract_features,cifar100 resnet18 seed1 sev[5],Tesla T4,0.0,2026-12-17 16:47:55
+E/02_extract_features,cifar100 resnet18 seed2 sev[5],Tesla T4,0.0,2026-12-17 16:48:06
+E/02_extract_features,cifar100 resnet18 seed3 sev[5],Tesla T4,71.1,2026-12-17 16:49:28
+E/02_extract_features,cifar100 resnet18 seed4 sev[5],Tesla T4,73.9,2026-12-17 16:50:55
+E/02_extract_features,cifar100 clip seed0 sev[5],Tesla T4,139.0,2026-12-17 16:53:27
+E/02_extract_features,"cifar10 resnet18 seed0 sev[1, 2, 3, 4, 5]",Tesla T4,229.1,2026-12-17 17:21:56
+E/02_extract_features,"cifar10 clip seed0 sev[1, 2, 3, 4, 5]",Tesla T4,438.8,2026-12-17 17:29:26
+E/02_extract_features,"cifar100 resnet18 seed0 sev[1, 2, 3, 4, 5]",Tesla T4,237.9,2026-12-17 17:33:31
+E/02_extract_features,"cifar100 clip seed0 sev[1, 2, 3, 4, 5]",Tesla T4,446.5,2026-12-17 17:41:10
+D/01_multiseed,,Tesla T4,549.1,2026-12-17 17:56:27
+D/02_robustness,,Tesla T4,455.4,2026-12-17 18:11:44
+C/01_calibration,,Tesla T4,58.8,2026-12-17 18:18:35
+C/02_diagnosis,,Tesla T4,591.2,2026-12-17 18:29:20
+B/01_logreg_selector,,Tesla T4,200.1,2026-12-17 18:37:26
+A/01_extract_augmented,cifar10 resnet18 seed0,Tesla T4,37.1,2026-12-17 18:39:21
+A/01_extract_augmented,cifar10 resnet18 seed1,Tesla T4,37.0,2026-12-17 18:40:08
+A/01_extract_augmented,cifar10 resnet18 seed2,Tesla T4,36.9,2026-12-17 18:40:52
+A/01_extract_augmented,cifar10 resnet18 seed3,Tesla T4,37.4,2026-12-17 18:41:38
+A/01_extract_augmented,cifar10 resnet18 seed4,Tesla T4,37.3,2026-12-17 18:42:23
+A/01_extract_augmented,cifar10 clip seed0,Tesla T4,68.4,2026-12-17 18:43:48
+A/01_extract_augmented,cifar100 resnet18 seed0,Tesla T4,36.9,2026-12-17 18:44:35
+A/01_extract_augmented,cifar100 resnet18 seed1,Tesla T4,37.0,2026-12-17 18:45:21
+A/01_extract_augmented,cifar100 resnet18 seed2,Tesla T4,37.1,2026-12-17 18:46:06
+A/01_extract_augmented,cifar100 resnet18 seed3,Tesla T4,37.4,2026-12-17 18:46:52
+A/01_extract_augmented,cifar100 resnet18 seed4,Tesla T4,36.7,2026-12-17 18:47:38
+A/01_extract_augmented,cifar100 clip seed0,Tesla T4,68.4,2026-12-17 18:49:03
+A/02_ablations,,Tesla T4,385.3,2026-12-17 19:11:20
+A/03_significance,,Tesla T4,388.5,2026-12-17 19:18:02
+E/03_evaluate,cifar10 seed0,cpu,210.6,2026-12-18 11:17:40
+D/01_multiseed,,cpu,0.0,2026-12-18 11:17:48
+D/02_robustness,,cpu,4776.6,2026-12-18 12:37:37
+C/01_calibration,,cpu,295.5,2026-12-18 12:42:41
+E/03_evaluate,cifar10 seed0,Tesla T4,191.0,2026-12-18 14:18:52
+D/01_multiseed,,Tesla T4,0.0,2026-12-18 14:19:01
+B/01_logreg_selector,,Tesla T4,0.0,2026-12-18 14:30:21
+C/02_diagnosis,repeats=10,Tesla T4,1190.3,2026-12-18 14:53:21
+B/01_logreg_selector,,Tesla T4,0.0,2026-12-18 14:53:29
+A/02_ablations,,Tesla T4,0.0,2026-12-18 14:53:52
+A/03_significance,,Tesla T4,344.9,2026-12-18 14:59:51
+A/04_extra_pairs,,Tesla T4,126.6,2026-12-18 16:21:15
+E/02_extract_features,"cifar10 resnet18 seed1 sev[1, 2, 3, 4, 5]",Tesla T4,228.2,2026-12-19 15:08:55
+E/02_extract_features,"cifar10 resnet18 seed2 sev[1, 2, 3, 4, 5]",Tesla T4,226.7,2026-12-19 15:12:50
+E/02_extract_features,"cifar10 resnet18 seed3 sev[1, 2, 3, 4, 5]",Tesla T4,224.5,2026-12-19 15:16:44
+E/02_extract_features,"cifar10 resnet18 seed4 sev[1, 2, 3, 4, 5]",Tesla T4,224.8,2026-12-19 15:20:37
+E/02_extract_features,"cifar100 resnet18 seed1 sev[1, 2, 3, 4, 5]",Tesla T4,227.3,2026-12-19 15:41:16
+E/02_extract_features,"cifar100 resnet18 seed2 sev[1, 2, 3, 4, 5]",Tesla T4,231.3,2026-12-19 15:45:16
+E/02_extract_features,"cifar100 resnet18 seed3 sev[1, 2, 3, 4, 5]",Tesla T4,225.6,2026-12-19 15:49:11
+E/02_extract_features,"cifar100 resnet18 seed4 sev[1, 2, 3, 4, 5]",Tesla T4,225.7,2026-12-19 15:53:05
+D/02_robustness,category severity fitsize,Tesla T4,2543.7,2026-12-19 16:35:39
+A/03_significance,,Tesla T4,402.7,2026-12-19 16:42:30
+A/04_extra_pairs,,Tesla T4,145.4,2026-12-19 16:45:03

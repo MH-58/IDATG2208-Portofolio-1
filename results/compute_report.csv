@@ -1,0 +1,16 @@
+device,gpu,script,runs,hours
+CPU,cpu,C/01_calibration,1,0.082
+CPU,cpu,D/02_robustness,1,1.327
+CPU,cpu,E/03_evaluate,1,0.058
+GPU,Tesla T4,A/01_extract_augmented,12,0.141
+GPU,Tesla T4,A/02_ablations,1,0.107
+GPU,Tesla T4,A/03_significance,3,0.316
+GPU,Tesla T4,A/04_extra_pairs,2,0.076
+GPU,Tesla T4,B/01_logreg_selector,1,0.056
+GPU,Tesla T4,C/01_calibration,1,0.016
+GPU,Tesla T4,C/02_diagnosis,2,0.495
+GPU,Tesla T4,D/01_multiseed,1,0.153
+GPU,Tesla T4,D/02_robustness,2,0.833
+GPU,Tesla T4,E/01_train_resnet,10,1.553
+GPU,Tesla T4,E/02_extract_features,24,1.271
+GPU,Tesla T4,E/03_evaluate,2,0.084
